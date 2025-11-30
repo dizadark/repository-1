@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Quintessential&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Headline:wght@200..700&display=swap');
+
+body {
+    font-family: "inter";
+}
+
+input {
+    font-size: 30px;
+}
+
+.headd {
+    text-align: center;
+}
+
+.zag {
+    color: rgb(5, 167, 207);
+    font-size: 40px;
+}
+
+.par {
+    width: 500px;
+    position: relative;
+    left: 600px;
+    color: rgb(92, 92, 92);
+}
+
+
+label {
+    filter: drop-shadow(0px 0px 5px grey);
+}
